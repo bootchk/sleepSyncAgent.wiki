@@ -20,6 +20,8 @@ The context is:
 * units have local clocks using 32kHz crystal with about 20ppm accuracy
 * the radios take much more power (3mA) than the local clocks (<2uA)
 
+(Typically, you see "two years on a coin cell" quoted for the radio.  That is for a beacon, where the radio is duty cycled but is talking to a unit that is always powered and listening or repetitively broadcasting, such as a phone.)
+
 ## Duty Cycling
 
 Duty cycling means: turning on and off.  Duty cycling reduces average power.
