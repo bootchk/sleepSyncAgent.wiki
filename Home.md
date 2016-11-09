@@ -1,3 +1,3 @@
-Welcome to the sleepSyncAgent wiki!
+This wiki contains documentation for the SleepSyncAgent project.
 
-Work in progress
+The project README file is a QuickStart.
